@@ -999,6 +999,20 @@
         @media (max-width: 1024px) { #voz-alta { padding: 5rem 2rem; } }
         @media (max-width: 560px) { .voz-grid { grid-template-columns: 1fr; max-width: 380px; margin: 0 auto; } }
 
+        /* ── AJUSTE CELULAR: que nada sea más ancho que la pantalla ── */
+        @media (max-width: 760px) {
+            #hero { grid-template-columns: minmax(0, 1fr); }
+            .hero-btns { flex-wrap: wrap; }
+            .hero-btns a { flex: 1 1 100%; text-align: center; }
+            #problema, #diferencial, #sobre-mi, #contacto { grid-template-columns: minmax(0, 1fr); }
+            .contacto-link { overflow-wrap: anywhere; }
+        }
+        @media (max-width: 480px) {
+            .metodologia-steps { grid-template-columns: minmax(0, 1fr); }
+            .metodologia-step { padding: 2rem 1.5rem; }
+            .contacto-left, .contacto-right { padding: 4.5rem 1.5rem; }
+        }
+
         /* ── INSIGHTS: read-more collapse ── */
         .insight-body {
             overflow: hidden;
